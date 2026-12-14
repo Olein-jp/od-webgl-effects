@@ -3,7 +3,7 @@
  * Plugin Name: OD WebGL Effects
  * Plugin URI: https://github.com/Olein-jp/od-webgl-effects
  * Description: WebGL background effects for WordPress blocks.
- * Version: 0.1.1
+ * Version: 0.1.2
  * Requires at least: 6.9
  * Requires PHP: 8.1
  * Author: Koji Kuno
